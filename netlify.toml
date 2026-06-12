@@ -1,0 +1,7 @@
+[build]
+  publish = "."
+  command = ""
+
+[context.production.environment]
+  # Puedes ajustar variables de entorno aquí si hace falta
+  NODE_VERSION = "18"

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FC FEST COMPETITION</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="side-logo side-logo-left"><img src="Logo.png" alt="Logo lateral" /></div>
+  <div class="side-logo side-logo-right"><img src="Logo.png" alt="Logo lateral" /></div>
+  <main class="page-shell">
+    <section class="hero">
+      <div class="logo-card">
+        <img class="logo-image" src="Logo.png" alt="FC FEST COMPETITION logo" />
+        <div>
+          <h1>FC FEST COMPETITION</h1>
+          <p>16 participantes organizados aleatoriamente en un cuadro de octavos.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="form-panel">
+      <h2>Participantes</h2>
+      <p>Los 16 participantes se muestran por defecto. Puedes modificar nombres o usar el botón para cargar la selección.</p>
+      <div class="grid-inputs" id="inputsContainer"></div>
+      <div class="actions">
+        <button id="startBtn">Cargar jugadores</button>
+        <button id="resetBtn" class="secondary">Reiniciar</button>
+      </div>
+    </section>
+
+    <section class="selection-panel">
+      <h2>Selección de octavos</h2>
+      <p>Usa el botón para asignar jugadores a posiciones una a una o generar todos los giros automáticamente.</p>
+      <div class="selection-grid">
+        <article class="selection-card">
+          <h3>Jugadores disponibles</h3>
+          <div class="selection-list" id="playerList"></div>
+        </article>
+        <article class="selection-card">
+          <h3>Posiciones disponibles</h3>
+          <div class="selection-list" id="positionList"></div>
+        </article>
+      </div>
+      <div class="actions">
+        <button id="spinBtn" disabled>Girar siguiente</button>
+        <button id="autoBtn" disabled>Generar todo</button>
+      </div>
+      <div class="result-alert" id="resultAlert">Presiona "Cargar jugadores" para comenzar.</div>
+      <p class="hint">Cada selección elimina el jugador y la posición elegidos.</p>
+    </section>
+
+    <section class="bracket-panel" id="bracketPanel">
+      <h2>Cuadro de Octavos</h2>
+      <div class="bracket" id="bracket"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
